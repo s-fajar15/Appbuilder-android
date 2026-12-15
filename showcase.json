@@ -1,0 +1,125 @@
+{
+  "name": "App Builder",
+  "tagline": "Bangun APK Android langsung di Android.",
+  "logo": {
+    "svg": "assets/icon/icon.svg",
+    "png": "assets/icon/icon-rounded-1024.png",
+    "png_square": "assets/icon/icon-1024.png",
+    "png_transparent": "assets/icon/icon-transparent-1024.png",
+    "brand_color": "#D4FF4F",
+    "ink_color": "#14171C"
+  },
+  "description": "App Builder adalah IDE ringan untuk HP Android ARM64. Kamu bisa menulis kode, mengatur dependensi, lalu membuat APK debug atau release tanpa komputer. JDK, Gradle, dan Android SDK dipasang di dalam aplikasi itu sendiri. Layar build menjelaskan apa yang sedang terjadi dan, saat gagal, di mana dan kenapa.",
+  "purpose": "Membuat dan memperbaiki aplikasi Android hanya dengan HP, tanpa laptop dan tanpa merangkai perintah Gradle manual di Termux.",
+  "features": [
+    {
+      "title": "Banyak jenis proyek",
+      "text": "Android (Kotlin/Java, Compose/XML), Flutter, Dart, Python, Web, dan bahasa lain."
+    },
+    {
+      "title": "Update dari ZIP",
+      "text": "Timpa kode proyek dengan isi ZIP, lengkap dengan pratinjau, cadangan, dan urungkan."
+    },
+    {
+      "title": "Editor kode",
+      "text": "Pewarnaan sintaks banyak bahasa, banyak tab, cari dan ganti, ekstensi dan tema."
+    },
+    {
+      "title": "Build yang jelas",
+      "text": "Persentase, langkah, waktu, memori Gradle, peringatan, dan log langsung yang bisa difilter."
+    },
+    {
+      "title": "Diagnosis error",
+      "text": "Error bisa diketuk ke barisnya dan ada perbaikan satu ketukan untuk masalah umum."
+    },
+    {
+      "title": "Signing dan rilis",
+      "text": "Debug APK, Release APK, Release AAB, serta pengelola kunci."
+    },
+    {
+      "title": "SDK Manager dan terminal",
+      "text": "Pasang JDK, Gradle, Platform, dan Build-Tools dari dalam aplikasi."
+    },
+    {
+      "title": "Git dan GitHub",
+      "text": "Clone, commit, branch, push, pull, dan build lewat GitHub Actions."
+    },
+    {
+      "title": "Cadangan toolchain",
+      "text": "Ekspor dan impor seluruh toolchain supaya tidak mengunduh ulang."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "assets/screens/01-proyek.png",
+      "caption": "Daftar proyek",
+      "kind": "rancangan"
+    },
+    {
+      "file": "assets/screens/02-build-berjalan.png",
+      "caption": "Build berjalan",
+      "kind": "rancangan"
+    },
+    {
+      "file": "assets/screens/03-build-gagal.png",
+      "caption": "Build gagal dengan penyebab dan perbaikan",
+      "kind": "rancangan"
+    },
+    {
+      "file": "assets/screens/04-build-berhasil.png",
+      "caption": "Build berhasil",
+      "kind": "rancangan"
+    }
+  ],
+  "tech": [
+    "Kotlin 2.1",
+    "Jetpack Compose",
+    "Android Gradle Plugin 8.9.1",
+    "Gradle 8.11.1",
+    "JGit",
+    "Termux terminal library",
+    "Google Sans",
+    "JUnit 4"
+  ],
+  "platform": {
+    "os": "Android 8.0 (API 26) atau lebih baru",
+    "abi": "ARM64",
+    "target_sdk": 28,
+    "compile_sdk": 36
+  },
+  "version": {
+    "name": "0.1",
+    "code": 1,
+    "released": "2026-10-20"
+  },
+  "status": "Pengembangan awal. Jalan di satu perangkat, belum diuji luas.",
+  "license": "MIT",
+  "author": {
+    "name": "s.fajar",
+    "github": "https://github.com/s-fajar15"
+  },
+  "links": {
+    "repository": "https://github.com/s-fajar15/Appbuilder-android",
+    "docs": "https://github.com/s-fajar15/Appbuilder-android/blob/main/docs/PANDUAN.md",
+    "changelog": "https://github.com/s-fajar15/Appbuilder-android/blob/main/CHANGELOG.md",
+    "download": "https://github.com/s-fajar15/Appbuilder-android/releases",
+    "issues": "https://github.com/s-fajar15/Appbuilder-android/issues"
+  },
+  "changelog": [
+    {
+      "version": "Belum dirilis",
+      "items": [
+        "Update dari ZIP: timpa kode proyek dengan isi ZIP, ada pratinjau, cadangan, dan urungkan",
+        "Tampilan baru: mode gelap aksen lime, dock navigasi, kartu proyek besar, layar build dengan persentase besar",
+        "Estimasi sisa waktu dan filter log di layar build"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-10-20",
+      "items": [
+        "Rilis pertama: proyek, editor, build APK/AAB di HP, signing, SDK Manager, terminal, Git dan GitHub, build lewat GitHub Actions, sinkron folder, Flutter dan Dart"
+      ]
+    }
+  ]
+}

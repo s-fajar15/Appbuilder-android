@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon: the same glyph in one color; the system tints it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M35,75L54,35L73,75" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51.5,60H56.5A2.5,2.5 0 0,1 59,62.5V67.5A2.5,2.5 0 0,1 56.5,70H51.5A2.5,2.5 0 0,1 49,67.5V62.5A2.5,2.5 0 0,1 51.5,60Z" />
+</vector>
