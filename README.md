@@ -17,8 +17,6 @@ App Builder adalah IDE ringan untuk HP Android ARM64. Kamu bisa menulis kode, me
   <img src="assets/screens/04-build-berhasil.png" alt="Build berhasil" width="22%">
 </p>
 
-> Gambar di atas masih rancangan tampilan. Screenshot dari aplikasi yang berjalan akan menggantikannya.
-
 ## Kenapa dibuat
 
 Saya ingin bisa membuat dan memperbaiki aplikasi Android hanya dengan HP. Kebanyakan alat build butuh laptop, dan menjalankan Gradle lewat Termux butuh banyak perintah manual. App Builder menyatukan semuanya: editor, pengelola toolchain, dan layar build yang menjelaskan apa yang sedang terjadi, termasuk saat build gagal.
@@ -55,18 +53,7 @@ Saya ingin bisa membuat dan memperbaiki aplikasi Android hanya dengan HP. Kebany
 - **Preview Compose:** membaca fungsi `@Preview` tanpa build penuh (hasilnya perkiraan).
 - **Cadangan toolchain:** ekspor JDK, Gradle, SDK, dan cache ke satu ZIP supaya tidak perlu mengunduh ulang setelah pasang ulang.
 - **Flutter dan Dart:** perlu HP yang sudah di-root.
-
-## Tampilan
-
-<p align="center">
-  <img src="assets/screens/01-proyek.png" alt="Proyek" width="30%">
-  <img src="assets/screens/02-build-berjalan.png" alt="Build berjalan" width="30%">
-</p>
-<p align="center">
-  <img src="assets/screens/03-build-gagal.png" alt="Build gagal" width="30%">
-  <img src="assets/screens/04-build-berhasil.png" alt="Build berhasil" width="30%">
-</p>
-
+- 
 ## Teknologi
 
 - Kotlin 2.1 dan Jetpack Compose (tanpa Material)
